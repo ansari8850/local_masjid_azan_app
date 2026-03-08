@@ -1,0 +1,177 @@
+{
+  "@@locale": "en",
+  "appTitle": "Masjid Connect",
+  "loginAsMasjid": "Login as Masjid",
+  "loginAsNamazi": "Login as Namazi",
+  "login": "Login",
+  "signup": "Sign Up",
+  "email": "Email",
+  "password": "Password",
+  "confirmPassword": "Confirm Password",
+  "forgotPassword": "Forgot Password?",
+  "otpVerification": "OTP Verification",
+  "enterOtp": "Enter the OTP sent to your email",
+  "verify": "Verify",
+  "resendOtp": "Resend OTP",
+  "fullName": "Full Name",
+  "phoneNumber": "Phone Number",
+  "selectRole": "Select Your Role",
+  "welcome": "Welcome",
+  "welcomeBack": "Welcome Back",
+  "createAccount": "Create Account",
+  "alreadyHaveAccount": "Already have an account?",
+  "dontHaveAccount": "Don't have an account?",
+  "orContinueWith": "Or continue with",
+  "resetPassword": "Reset Password",
+  "sendResetLink": "Send Reset Link",
+  "enterEmail": "Enter your email address",
+
+  "dashboard": "Dashboard",
+  "home": "Home",
+  "profile": "Profile",
+  "settings": "Settings",
+  "notifications": "Notifications",
+  "logout": "Logout",
+
+  "masjidName": "Masjid Name",
+  "address": "Address",
+  "city": "City",
+  "sectType": "Sect Type",
+  "prayerMethod": "Prayer Calculation Method",
+  "jamaatDelay": "Jamaat Delay (minutes)",
+  "editProfile": "Edit Profile",
+  "saveChanges": "Save Changes",
+
+  "fajr": "Fajr",
+  "dhuhr": "Dhuhr",
+  "asr": "Asr",
+  "maghrib": "Maghrib",
+  "isha": "Isha",
+  "jummah": "Jummah",
+  "sunrise": "Sunrise",
+  "tahajjud": "Tahajjud",
+  "azanTime": "Azan Time",
+  "iqamahTime": "Iqamah Time",
+  "managePrayerTimes": "Manage Prayer Times",
+  "prayerTimes": "Prayer Times",
+
+  "announcements": "Announcements",
+  "createAnnouncement": "Create Announcement",
+  "announcementTitle": "Title",
+  "announcementDescription": "Description",
+  "publish": "Publish",
+
+  "events": "Events",
+  "createEvent": "Create Event",
+  "eventName": "Event Name",
+  "eventDate": "Event Date",
+  "eventTime": "Event Time",
+  "eventDescription": "Event Description",
+  "upcomingEvents": "Upcoming Events",
+
+  "donations": "Donations",
+  "createCampaign": "Create Campaign",
+  "campaignName": "Campaign Name",
+  "targetAmount": "Target Amount",
+  "raisedAmount": "Raised Amount",
+  "donate": "Donate",
+  "donationProgress": "Donation Progress",
+
+  "followers": "Followers",
+  "followersCount": "{count} Followers",
+  "@followersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "follow": "Follow",
+  "unfollow": "Unfollow",
+  "following": "Following",
+
+  "nearbyMasjids": "Nearby Masjids",
+  "searchMasjid": "Search Masjid",
+  "distance": "Distance",
+  "sect": "Sect",
+  "viewDetails": "View Details",
+  "favouriteMasjid": "Favourite Masjid",
+  "setAsFavourite": "Set as Favourite",
+
+  "azanPlayer": "Azan Player",
+  "playAzan": "Play Azan",
+  "stopAzan": "Stop Azan",
+  "selectAzan": "Select Azan",
+  "azanLibrary": "Azan Library",
+  "uploadAzan": "Upload Azan Audio",
+
+  "attendance": "Attendance",
+  "markAttendance": "Mark Attendance",
+  "attendanceTracker": "Attendance Tracker",
+  "weeklyStats": "Weekly Stats",
+  "monthlyStats": "Monthly Stats",
+  "streak": "Streak",
+  "totalPrayers": "Total Prayers",
+  "prayersThisWeek": "Prayers This Week",
+  "currentStreak": "Current Streak",
+
+  "feed": "Feed",
+  "masjidFeed": "Masjid Feed",
+  "noUpdates": "No updates yet",
+
+  "azanIn": "Azan in {minutes} minutes",
+  "@azanIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "jamaatIn": "Jamaat in {minutes} minutes",
+  "@jamaatIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+
+  "todaysPrayerTimes": "Today's Prayer Times",
+  "nextPrayer": "Next Prayer",
+  "recentAnnouncements": "Recent Announcements",
+
+  "enableLocation": "Enable Location",
+  "locationPermission": "Location Permission",
+  "locationDescription": "Enable location to discover nearby masjids",
+  "allowLocation": "Allow Location Access",
+
+  "darkMode": "Dark Mode",
+  "lightMode": "Light Mode",
+  "systemDefault": "System Default",
+  "language": "Language",
+  "theme": "Theme",
+  "about": "About",
+  "version": "Version",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+  "deleteAccount": "Delete Account",
+
+  "noData": "No data available",
+  "error": "Something went wrong",
+  "retry": "Retry",
+  "loading": "Loading...",
+  "success": "Success",
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "delete": "Delete",
+  "edit": "Edit",
+  "save": "Save",
+  "search": "Search",
+  "close": "Close",
+  "back": "Back",
+  "next": "Next",
+  "done": "Done",
+  "skip": "Skip",
+  "seeAll": "See All",
+  "days": "days"
+}
